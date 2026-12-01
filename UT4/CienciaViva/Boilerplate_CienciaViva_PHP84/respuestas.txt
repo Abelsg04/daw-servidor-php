@@ -1,0 +1,19 @@
+EJERCICIO 1.A · DECISIONES DE ALMACENAMIENTO
+
+Preferencias del programa durante 14 días:
+Mecanismo:Cookies
+Motivo y precaución:Le permite recordar preferencias no sensibles para que no se tenga que estar identificando.
+Hay que tener cuidado con ellas ya que son manipulables por el cliente entonces siempre hay que validar los datos y nunca guardar contraseñas ni hashes
+
+Identidad de una cuenta entre peticiones:
+Mecanismo: Sesiones
+Motivo y precaución: Con las sesiones podemos hacer que el usuario que se veriifica mantenga su rol a traves de la pagina web entera pudiendo navegar y
+mantener los permisos quuue tenga. Hay quue tener precaucion con regenerar el ID de sesion al hacer login y tambien crear tiemout y cerrar bien las sesiones
+
+EJERCICIO 2.A · AUTENTICACIÓN
+
+Función utilizada para comprobar la contraseña:password_verify()
+¿Por qué se almacena un hash y no la contraseña en claro?
+se almacena el hash para quue si alguien ataca no puede obtener la contraseña directamente ya que convertir a hash es irreversible
+Mensaje común ante correo desconocido y contraseña errónea:
+Credenciales incorrectas

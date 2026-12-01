@@ -1,0 +1,28 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+.theme-claro {
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.theme-oscuro {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+}
+
+.theme-oscuro a {
+    color: #8ab4f8;
+}
+
+.size-normal {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.size-compacto {
+    font-size: 13px;
+    line-height: 1.2;
+}

@@ -1,0 +1,15 @@
+{
+    "name": "abel/practica-ut3",
+    "autoload": {
+        "psr-4": {
+            "Abel\\PracticaUt3\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abel Segoviano Guadaño",
+            "email": "abelsg2004@gmail.com"
+        }
+    ],
+    "require": {}
+}

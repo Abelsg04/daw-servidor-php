@@ -1,0 +1,18 @@
+Me gustaria comentar lo que he hecho en este ejercicio ya que me ha llevado sus 3-4 horitas pero voy un poco corto de
+tiempo si me llegara a sobrar tiempo lo comentare o hare un readme.md de esos que molan
+
+Cuestiones de reflexión
+1. ¿Qué diferencia existe entre password_hash() y cifrar una contraseña?
+
+La diferencia es que cuando tu cifras una contraseña lo que realmente estas haciendo es transformarla con una clave y
+cualquiera que tenga esa clave puede descifrar la contraseña, y hacer el password_hash() lo que hace es que la transforma
+sin vuelta atras por asi decirlo con nada puedes volver a transformarla
+
+2. ¿Por qué debemos regenerar el identificador de sesión después del login?
+
+Lo hacemos para asegurarnos de que ningun usuario malicioso intente colar algun tipo de codigo o algo
+y creo que por eso es una buena practica
+
+3. ¿Qué información mínima necesita realmente la sesión para identificar al usuario?
+
+Necesta el id del usuario
