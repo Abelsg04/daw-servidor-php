@@ -1,0 +1,14 @@
+{
+  "name": "ies-infanta-elena/meepleclub",
+  "description": "Proyecto didáctico de DWES para estado, sesiones, autenticación, autorización, seguridad y arquitectura PHP básica.",
+  "type": "project",
+  "require": {
+    "php": "^8.4"
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000 -t public"
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
