@@ -9,23 +9,23 @@ $costeInicial = $precioNoche*$numeroNoches;
 $costeConDescuento = $costeInicial-$descuento;
 //echo var_dump($precioNoche); Esta variable es un string la cual mas tarde multiplicaremos por otro string
 ?>
-    <!doctype html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport"
-              content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
-        <title>Document</title>
-    </head>
-    <body>
-    <h1>Resumen reserva:</h1>
-    <p>Coste inicial: <?= $costeInicial ?></p>
-    <p>Descuento aplicado: <?=  $costeConDescuento ?></p>
-    <p>Gastos de gestion: <?= $gastosGestion ?></p>
-    <p>Importe final: <?=$costeConDescuento+$gastosGestion?></p>
-    </body>
-    </html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<h1>Resumen reserva:</h1>
+<p>Coste inicial: <?= $costeInicial ?></p>
+<p>Descuento aplicado: <?=  $costeConDescuento ?></p>
+<p>Gastos de gestion: <?= $gastosGestion ?></p>
+<p>Importe final: <?=$costeConDescuento+$gastosGestion?></p>
+</body>
+</html>
 
 <?php
 //echo var_dump($costeInicial); Esta variable pasa a ser float aun que se construlla con un string por

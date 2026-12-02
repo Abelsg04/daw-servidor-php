@@ -36,3 +36,4 @@ mostrarProducto($nombreProducto);
 //Pues como te he comentado antes yo si que se los cambiaria para que en el futuro no dieran problemas ya que
 //el codigo es simple pero si en un futuro dicen de cambiar el precio o cualquier cosa va a ser mejor y mas
 //facil de controlar is es un numero a secas o un float que un string
+?>
