@@ -1,0 +1,11 @@
+{
+  "name": "ies-infanta-elena/vertexia-ut4",
+  "description": "Proyecto inicial del examen práctico UT4 de DWES - 26 noviembre 2026",
+  "type": "project",
+  "require": {
+    "php": "^8.4"
+  },
+  "scripts": {
+    "serve": "php -S localhost:8000 -t public"
+  }
+}
